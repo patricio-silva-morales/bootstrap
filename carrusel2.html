@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+
+    <head>
+        <meta charset="utf-8" />
+        <title>Carrusel de Libros</title>
+
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" />
+
+        <style>
+            body {
+                background: #1f1f1f;
+            }
+
+            .carousel .card {
+                border: 0;
+            }
+
+            .carousel .card-img-top {
+                height: 260px;
+                object-fit: cover;
+            }
+
+            .carousel-indicators li {
+                background-color: #000000;
+            }
+
+            .carousel-indicators .active {
+                background-color: #1f1f1f;
+            }
+
+
+        </style>
+    </head>
+
+    <body>
+        <div class="container py-4">
+
+            <div id="carouselLibros" class="carousel slide" data-ride="carousel" data-interval="1000">
+                <ol class="carousel-indicators">
+                    <li data-target="#carouselLibros" data-slide-to="0" class="active"></li>
+                    <li data-target="#carouselLibros" data-slide-to="1"></li>
+                    <li data-target="#carouselLibros" data-slide-to="2"></li>
+                    <li data-target="#carouselLibros" data-slide-to="3"></li>
+                    <li data-target="#carouselLibros" data-slide-to="4"></li>
+                    <li data-target="#carouselLibros" data-slide-to="5"></li>
+                </ol>
+
+                <div class="carousel-inner">
+
+                    <div class="carousel-item active">
+                        <div class="card shadow-sm mx-auto" style="max-width: 520px;">
+                            <img class="card-img-top" src="https://picsum.photos/seed/libro1/900/600"
+                                alt="Portada del libro 1">
+                            <div class="card-body">
+                                <h5 class="card-title mb-1">El Umbral de Neón</h5>
+                                <p class="card-text text-muted mb-3">A. Rojas</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="badge badge-light">Ciencia ficción</span>
+                                    <strong>$12.990</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="card shadow-sm mx-auto" style="max-width: 520px;">
+                            <img class="card-img-top" src="https://picsum.photos/seed/libro2/900/600"
+                                alt="Portada del libro 2">
+                            <div class="card-body">
+                                <h5 class="card-title mb-1">Mapas del Silencio</h5>
+                                <p class="card-text text-muted mb-3">V. Contreras</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="badge badge-light">Narrativa</span>
+                                    <strong>$10.490</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="card shadow-sm mx-auto" style="max-width: 520px;">
+                            <img class="card-img-top" src="https://picsum.photos/seed/libro3/900/600"
+                                alt="Portada del libro 3">
+                            <div class="card-body">
+                                <h5 class="card-title mb-1">Código en Llamas</h5>
+                                <p class="card-text text-muted mb-3">M. Silva</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="badge badge-light">Tecnología</span>
+                                    <strong>$14.990</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="card shadow-sm mx-auto" style="max-width: 520px;">
+                            <img class="card-img-top" src="https://picsum.photos/seed/libro4/900/600"
+                                alt="Portada del libro 4">
+                            <div class="card-body">
+                                <h5 class="card-title mb-1">La Casa de Papel y Viento</h5>
+                                <p class="card-text text-muted mb-3">S. Herrera</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="badge badge-light">Fantasía</span>
+                                    <strong>$11.990</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="card shadow-sm mx-auto" style="max-width: 520px;">
+                            <img class="card-img-top" src="https://picsum.photos/seed/libro5/900/600"
+                                alt="Portada del libro 5">
+                            <div class="card-body">
+                                <h5 class="card-title mb-1">Pequeño Manual de Ideas</h5>
+                                <p class="card-text text-muted mb-3">L. Andrade</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="badge badge-light">Ensayo</span>
+                                    <strong>$9.990</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="card shadow-sm mx-auto" style="max-width: 520px;">
+                            <img class="card-img-top" src="https://picsum.photos/seed/libro6/900/600"
+                                alt="Portada del libro 6">
+                            <div class="card-body">
+                                <h5 class="card-title mb-1">Crónicas del Sur</h5>
+                                <p class="card-text text-muted mb-3">P. Muñoz</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="badge badge-light">Historia</span>
+                                    <strong>$13.490</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <a class="carousel-control-prev" href="#carouselLibros" role="button" data-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="sr-only">Anterior</span>
+                </a>
+                <a class="carousel-control-next" href="#carouselLibros" role="button" data-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="sr-only">Siguiente</span>
+                </a>
+            </div>
+
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+
+</html>
